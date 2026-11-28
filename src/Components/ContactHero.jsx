@@ -26,8 +26,8 @@ const contactChannels = [
   {
     id: "appel-direct",
     label: "Ligne directe",
-    value: "+221 33 000 00 00",
-    href: "tel:+221330000000",
+    value: "+221 77 292 57 57",
+    href: "tel:+221772925757",
     icon: (
       <svg
         className="h-4 w-4"
@@ -48,8 +48,8 @@ const contactChannels = [
   {
     id: "email-direct",
     label: "E-mail",
-    value: "contact@3scomservices.com",
-    href: "mailto:contact@3scomservices.com",
+    value: "3snumerique@gmail.com",
+    href: "mailto:3snumerique@gmail.com",
     icon: (
       <svg
         className="h-4 w-4"
