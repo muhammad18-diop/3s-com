@@ -2,89 +2,91 @@ import { useState } from "react";
 
 const filters = [
   { key: "tous", label: "Toutes les réalisations" },
-  { key: "impression", label: "Impression" },
-  { key: "signaletique", label: "Signalétique & Branding" },
-  { key: "serigraphie", label: "Sérigraphie & Broderie" },
-  { key: "evenementiel", label: "Événementiel" },
-  { key: "confection", label: "Confection & Goodies" },
+  { key: "offset", label: "Impression Offset" },
+  { key: "numerique", label: "Numérique & Supports" },
+  { key: "signaletique", label: "Signalétique & Véhicules" },
+  { key: "textile", label: "Sérigraphie, Broderie & Confection" },
+  { key: "evenementiel", label: "Audiovisuel & Événementiel" },
 ];
 
 const projects = [
   {
-    id: "cartes-brochures-commerciales",
-    title: "Pack papeterie & brochures commerciales",
-    category: "impression",
-    categoryLabel: "Impression offset & numérique",
-    client: "Cabinet de conseil & services",
+    id: "offset-papeterie-brochures",
+    title: "Flyers, brochures, cartes de visite & carnets",
+    category: "offset",
+    categoryLabel: "Impression Offset",
+    client: "Entreprises, institutions & événements",
     summary:
-      "Impression de cartes de visite 350g pelliculées mat, dépliants 3 volets et chemises à rabats aux couleurs de l'entreprise.",
-    tags: ["Offset / Numérique", "Pelliculage mat", "Livraison sur site"],
+      "Impression en série de flyers, dépliants, plaquettes, cartes de visite, calendriers, invitations, enveloppes, carnets de facture et packaging.",
+    tags: ["Flyers & dépliants", "Cartes & carnets", "Brochures & packaging"],
     image:
-      "https://cdn.prod.website-files.com/659b35bc94cb89bfbb4aac25/65aa43ed18ef6506a470d7e5_655e003ce0a3d8cbe70ef6c0_Cartes%2520de%2520visite%2520-%2520Limoges%2520(1)%2520(1).png",
-    alt: "Brochures imprimées et cartes de visite réalisées par 3S COM & SERVICES",
+      "https://plus.unsplash.com/premium_photo-1682145831233-066bfcafdfed?auto=format&fit=crop&w=900&q=80",
+    alt: "Impression offset de flyers, brochures et supports de papeterie",
   },
   {
-    id: "enseigne-vitrophanie-vitrine",
-    title: "Enseigne rigide & habillage de vitrine",
+    id: "numerique-bache-vinyl-flex",
+    title: "Bâches, vinyles, one way & supports flex",
+    category: "numerique",
+    categoryLabel: "Numérique & Supports",
+    client: "Commerces, campagnes & affichage",
+    summary:
+      "Réalisation de supports sur vinyl, bâche, one way, papier dos bleu, transparent et flex avec finitions et prédécoupe adaptées.",
+    tags: ["Vinyl & bâche", "One way & dos bleu", "Transparent & flex"],
+    image:
+      "https://images.unsplash.com/photo-1716471330463-f475b00f0506?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    alt: "Supports grand format, nuanciers et finitions d'impression numérique",
+  },
+  {
+    id: "signaletique-enseignes-covering",
+    title: "Enseignes, totems, kakémonos & branding véhicule",
     category: "signaletique",
-    categoryLabel: "Signalétique & branding",
-    client: "Point de vente & showroom",
+    categoryLabel: "Signalétique & Véhicules",
+    client: "Points de vente & flottes commerciales",
     summary:
-      "Conception et pose d'une signalétique visible de loin avec panneau extérieur résistant et vitrophanie sur mesure.",
-    tags: ["Enseigne extérieure", "Vitrophanie", "Pose & finition"],
+      "Fabrication et pose d'enseignes, totems, kakémonos, drapeaux, chevalets, plaques de portes, oriflammes et branding véhicule (simple ou total covering).",
+    tags: ["Enseignes & totems", "Kakémonos & drapeaux", "Branding véhicule"],
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/5/5f/Old_Bakery_-_29_rue_des_Francs-Bourgeois%2C_Paris.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
-    alt: "Enseigne commerciale et vitrophanie posées par 3S COM & SERVICES",
+      "https://images.pexels.com/photos/33432833/pexels-photo-33432833/free-photo-of-vibrant-urban-scene-in-dakar-senegal.jpeg?auto=compress&cs=tinysrgb&w=900",
+    alt: "Enseignes, affichage et environnement urbain de communication visuelle à Dakar",
   },
   {
-    id: "polos-brodes-tenues-equipe",
-    title: "Polos brodés & tenues d'équipe",
-    category: "serigraphie",
-    categoryLabel: "Sérigraphie & broderie",
-    client: "Équipe technique & commerciale",
+    id: "textile-broderie-tenues-confection",
+    title: "Polos, t-shirts, tenues de travail & confection",
+    category: "textile",
+    categoryLabel: "Sérigraphie, Broderie & Confection",
+    client: "Équipes terrain, clubs & hôtellerie",
     summary:
-      "Broderie haute tenue du logo sur polos et tenues professionnelles pour renforcer la visibilité des équipes sur le terrain.",
-    tags: ["Broderie", "Sérigraphie", "Tenues pros"],
-    image: "https://textile-print.fr/wp-content/uploads/2026/06/polo-personnalise.png",
-    alt: "Polos et textiles professionnels brodés par 3S COM & SERVICES",
+      "Marquage et confection de t-shirts, polos, maillots, casquettes, gilets, tenues de travail, blouses, blousons, sacs, draps, nappes et serviettes.",
+    tags: ["Sérigraphie & broderie", "Tenues de travail", "Confection & sacs"],
+    image:
+      "https://plus.unsplash.com/premium_photo-1683121531752-170305bde968?auto=format&fit=crop&w=900&q=80",
+    alt: "Atelier de confection et personnalisation textile",
   },
   {
-    id: "stand-rollup-evenement",
-    title: "Roll-up, kakémonos & supports de salon",
+    id: "audiovisuel-spots-evenements",
+    title: "Spots vidéo, tournages, lancements & salons",
     category: "evenementiel",
-    categoryLabel: "Communication événementielle",
-    client: "Conférence & lancement produit",
+    categoryLabel: "Audiovisuel & Événementiel",
+    client: "Marques, organisations & salons",
     summary:
-      "Réalisation rapide de roll-up autoportants, bâches d'accueil et badges nominatifs prêts pour l'installation événementielle.",
-    tags: ["Roll-up", "Bâche", "Badges événement"],
+      "Réalisation de spots vidéo, tournages/shootings, films, clips ainsi que l'accompagnement pour lancements de produits, animations, forums et salons.",
+    tags: ["Spots & tournage", "Lancement produit", "Forums & salons"],
     image:
-      "https://e4t5x9m6.rocketcdn.me/wp-content/uploads/2018/05/roll-up-salon-510x510.png",
-    alt: "Roll-up et supports événementiels installés par 3S COM & SERVICES",
+      "https://plus.unsplash.com/premium_photo-1681398556150-7fa0d1e72703?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    alt: "Équipe de projet préparant une campagne et un événement",
   },
   {
-    id: "goodies-mugs-sacs-personnalises",
-    title: "Mugs, sacs & articles personnalisés",
-    category: "confection",
-    categoryLabel: "Confection & personnalisation",
-    client: "Campagne client & fidélisation",
+    id: "goodies-cachets-bureautique",
+    title: "Mugs, cachets & équipements bureautiques",
+    category: "offset",
+    categoryLabel: "Impression & Bureautique",
+    client: "Bureaux & cadeaux d'entreprise",
     summary:
-      "Personnalisation de mugs, tote bags, stylos et carnets aux couleurs de la marque pour accompagner les temps forts clients.",
-    tags: ["Goodies", "Personnalisation", "Série sur mesure"],
+      "Objets personnalisés, cachets, matériels et consommables informatiques, livraison express et mobilier d'accompagnement.",
+    tags: ["Goodies & mugs", "Cachets", "Bureautique & express"],
     image:
-      "https://cms.cloudinary.vpsvc.com/images/if_ar_gt_1.1/c_scale,t_pdpHeroGallery_Gallery/if_else/c_scale,w_816/if_end/f_auto,q_auto:best,dpr_1.0/bynder-assets/0B5EE1D9-82C0-4882-AA66077AC6C50419/0B5EE1D9-82C0-4882-AA66077AC6C50419?cb=1791886840",
-    alt: "Objets publicitaires, mugs et sacs personnalisés par 3S COM & SERVICES",
-  },
-  {
-    id: "signaletique-directionnelle-bureaux",
-    title: "Signalétique intérieure & supports d'accueil",
-    category: "signaletique",
-    categoryLabel: "Signalétique & branding",
-    client: "Bureaux & espace d'accueil",
-    summary:
-      "Panneaux indicateurs, affichage d'accueil et supports d'information cohérents pour orienter visiteurs et collaborateurs.",
-    tags: ["Signalétique interne", "Supports rigides", "Charte unifiée"],
-    image: "https://www.mandarine-sn.com/img/p/1/4/0/4/5/2/140452.jpg",
-    alt: "Signalétique intérieure et affichage d'accueil par 3S COM & SERVICES",
+      "https://plus.unsplash.com/premium_photo-1661772194962-aaa4f2b1ead5?auto=format&fit=crop&w=900&q=80",
+    alt: "Objet personnalisé et espace de travail professionnel",
   },
 ];
 
@@ -115,9 +117,8 @@ export default function RealisationsGallery() {
           </h2>
 
           <p className="mt-4 text-base leading-7 text-gray-600">
-            Filtrez nos réalisations selon vos besoins pour visualiser des
-            exemples concrets d'impression, de signalétique, de marquage textile
-            et d'objets personnalisés.
+            Filtrez nos réalisations par domaine pour parcourir nos supports
+            offset, numériques, signalétiques, textiles et événementiels.
           </p>
         </div>
 

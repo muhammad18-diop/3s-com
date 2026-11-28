@@ -14,6 +14,7 @@ function Services() {
         <ServicesCatalog />
         <ServicesFocus />
         <ServicesDelivery />
+        <ServicesCatalog />
         <ServicesFAQ />
         <ServicesCTA />
         <Footer />
