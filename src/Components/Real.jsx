@@ -1,29 +1,32 @@
-
 import { Card, Button } from "flowbite-react";
 
 const projects = [
   {
     title: "Supports imprimés",
     category: "IMPRESSION",
-    image: "/images/realisation-impression.jpg",
+    image:
+      "https://plus.unsplash.com/premium_photo-1682145831233-066bfcafdfed?auto=format&fit=crop&w=900&q=80",
     description: "Flyers, brochures et supports publicitaires.",
   },
   {
     title: "Communication visuelle",
     category: "SIGNALÉTIQUE",
-    image: "/images/realisation-signaletique.jpg",
+    image:
+      "https://images.pexels.com/photos/33432833/pexels-photo-33432833/free-photo-of-vibrant-urban-scene-in-dakar-senegal.jpeg?auto=compress&cs=tinysrgb&w=900",
     description: "Enseignes, bâches et supports de visibilité.",
   },
   {
     title: "Textile personnalisé",
     category: "MARQUAGE TEXTILE",
-    image: "/images/realisation-textile.jpg",
+    image:
+      "https://plus.unsplash.com/premium_photo-1683121531752-170305bde968?auto=format&fit=crop&w=900&q=80",
     description: "T-shirts, polos et vêtements personnalisés.",
   },
   {
     title: "Objets publicitaires",
     category: "PERSONNALISATION",
-    image: "/images/realisation-objets.jpg",
+    image:
+      "https://plus.unsplash.com/premium_photo-1661772194962-aaa4f2b1ead5?auto=format&fit=crop&w=900&q=80",
     description: "Mugs, stylos et objets promotionnels.",
   },
 ];
@@ -71,7 +74,7 @@ export default function Realisations() {
               key={project.title}
               imgAlt={project.title}
               imgSrc={project.image}
-              className="h-full overflow-hidden border border-gray-100 shadow-sm transition-shadow duration-300 hover:shadow-lg"
+              className="h-full overflow-hidden border border-gray-100 shadow-sm transition-shadow duration-300 hover:shadow-lg [&_img]:h-52 [&_img]:w-full [&_img]:object-cover"
             >
               <p className="text-xs font-bold tracking-wider text-[#243C91]">
                 {project.category}

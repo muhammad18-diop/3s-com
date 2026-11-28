@@ -1,4 +1,3 @@
-
 import { Button, Badge } from "flowbite-react";
 
 const strengths = [
@@ -32,8 +31,8 @@ export default function OurStrengths() {
           {/* IMAGE */}
           <div className="relative">
             <img
-              src="/images/our-strengths.jpg"
-              alt="Solutions de communication, impression et personnalisation"
+              src="https://plus.unsplash.com/premium_photo-1661770023437-4620d3820de4?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Travail de conception graphique et contrôle de nuanciers couleurs"
               className="h-[400px] w-full rounded-lg object-cover sm:h-[500px]"
             />
 

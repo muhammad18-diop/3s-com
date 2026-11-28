@@ -16,7 +16,7 @@ export default function AboutHistory() {
           {/* Image à gauche */}
           <div className="overflow-hidden rounded-lg border border-gray-200 bg-white">
             <img
-              src="/photo-histoire.jpg"
+              src="/logo.jpeg"
               alt="Atelier et équipe de production 3S COM & SERVICES"
               className="h-[320px] w-full object-cover sm:h-[420px] lg:h-[460px]"
             />
@@ -42,9 +42,9 @@ export default function AboutHistory() {
             </p>
 
             <p className="mt-4 text-base leading-7 text-gray-600">
-              Au fil des projets, nous avons élargi nos compétences — de
+              Au fil des projets, nous avons élargi nos compétences de
               l'impression offset et numérique à la signalétique, en passant par
-              la sérigraphie, la broderie et l'événementiel — afin d'accompagner
+              la sérigraphie, la broderie et l'événementiel  afin d'accompagner
               chaque client de la conception jusqu'à la remise en main propre.
             </p>
 

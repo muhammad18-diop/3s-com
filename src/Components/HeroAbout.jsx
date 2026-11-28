@@ -59,8 +59,8 @@ export default function AboutHero() {
         {/* Image */}
         <div className="overflow-hidden rounded-lg">
           <img
-            src="/photo-about.jpg"
-            alt="L'équipe et l'atelier 3S COM & SERVICES"
+            src="https://plus.unsplash.com/premium_photo-1681398556150-7fa0d1e72703?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="Équipe en réunion examinant un document de projet"
             className="h-[320px] w-full object-cover sm:h-[420px] lg:h-[500px]"
           />
         </div>

@@ -187,7 +187,7 @@ export default function Footer() {
                   <span className="block text-xs font-medium text-white/60">
                     Adresse
                   </span>
-                  <span className="text-white/90">À compléter</span>
+                  <span className="text-white/90">Médina Rue 45x30</span>
                 </div>
               </li>
 
@@ -212,7 +212,7 @@ export default function Footer() {
                   <span className="block text-xs font-medium text-white/60">
                     Téléphone
                   </span>
-                  <span className="text-white/90">À compléter</span>
+                  <span className="text-white/90">+221 77 292 57 57</span>
                 </div>
               </li>
 
@@ -237,33 +237,12 @@ export default function Footer() {
                   <span className="block text-xs font-medium text-white/60">
                     Email
                   </span>
-                  <span className="text-white/90">À compléter</span>
+                  <span className="text-white/90">3snumerique@gmail.com</span>
                 </div>
               </li>
             </ul>
 
-            <Button
-              href="/contact"
-              className="mt-6 w-full !border-0 !bg-white px-4 py-2.5 font-semibold !text-[#243C91] shadow-sm transition hover:!bg-gray-100 sm:w-auto"
-            >
-              <span className="inline-flex items-center gap-2">
-                <span>Nous contacter</span>
-                <svg
-                  className="h-4 w-4"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  aria-hidden="true"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                  />
-                </svg>
-              </span>
-            </Button>
+      
           </div>
 
         </div>
