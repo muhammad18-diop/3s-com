@@ -7,6 +7,7 @@ import About from './Pages/About'
 import Services from './Pages/Services'
 import Realisations from './Pages/Realisations'
 import Contact from './Pages/Contact'
+import Boutiques from './Pages/Boutiques'
 
 function App() {
   
@@ -20,6 +21,7 @@ function App() {
         <Route path="/services" element={<Services />} />
         <Route path="/realisations" element={<Realisations />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/boutiques" element={<Boutiques />} />
       </Routes>
     </>
   )
